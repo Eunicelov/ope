@@ -1,0 +1,70 @@
+.introduction{
+    color:white;
+    background-color: yellow;
+}
+
+
+
+#lorem{
+    color: white;
+    background-color: rgb(16,16,24);
+    font-size: medium;
+
+}
+.table{
+    background-image: url("./assets/ope.jpg");
+    background-repeat:no-repeat;
+    background-size:50px;
+    background-position:top right ;
+    background-attachment: scroll;
+}
+
+.osun-state{
+    border-style: solid;
+    margin:50; 
+    padding: 50px;
+    background-color: blue;
+    height: 50px;
+    width:50px;
+}
+.welcome{
+    text-align: center;
+}
+.new-osun{
+    text-align: right;
+}
+.osun-logo1{
+
+    height: 100px;
+    width: 100px
+}
+.img.div{
+    display:grid;
+}
+
+.grp-log1{
+    display:flex;
+}
+
+.grp-logo2{
+    display:inline;
+    background-color:blue;
+}
+.grp-logo{
+    display:flex ;
+    background-color: rgb(16,16,100)
+}
+.form{
+    display:grid;
+    justify-content: flex;
+
+}
+.submits{
+    border:black solid 5px;
+    position:static;
+
+}
+.fixed{
+    position: fixed;
+    background-color: brown;
+}
